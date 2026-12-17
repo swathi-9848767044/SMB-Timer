@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #080812;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgba(15, 15, 35, 0.95);
+    border-bottom: 1px solid #30205c;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #b66bff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #bb72ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px 60px;
+    background:
+        radial-gradient(ellipse at top, #24104a 0%, transparent 65%);
+}
+
+.tagline {
+    color: #bb72ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(30px, 6vw, 58px);
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #ad5cff;
+    text-shadow: 0 0 25px #a13cff;
+}
+
+.subtitle {
+    color: #aaa8bd;
+    font-size: 14px;
+}
+
+.clock-card {
+    margin: 40px auto 0;
+    max-width: 420px;
+    padding: 25px;
+    background: rgba(25, 22, 48, 0.8);
+    border: 1px solid #7138a8;
+    border-radius: 18px;
+    box-shadow: 0 0 30px #6524a333;
+}
+
+.clock-card p {
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+#digitalClock {
+    font-family: 'Orbitron', sans-serif;
+    color: #c48aff;
+    font-size: clamp(30px, 7vw, 45px);
+    margin: 15px 0;
+    text-shadow: 0 0 15px #a64cff;
+}
+
+#todayDate {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.timer-section,
+.stopwatch-section,
+.about-section {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    color: #c18aff;
+}
+
+.section-text {
+    color: #999;
+    font-size: 13px;
+    margin: 12px 0 30px;
+}
+
+.timer-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px 25px;
+    background: linear-gradient(145deg, #17132c, #10101e);
+    border: 1px solid #7138a8;
+    border-radius: 22px;
+    box-shadow: 0 0 35px #6e28a522;
+}
+
+.timer-display {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(38px, 9vw, 65px);
+    color: #c18aff;
+    text-shadow: 0 0 20px #a64cff;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.time-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.time-inputs div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.time-inputs input {
+    width: 90px;
+    padding: 12px;
+    background: #080812;
+    border: 1px solid #7944ad;
+    border-radius: 9px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    outline: none;
+}
+
+.time-inputs label {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 19px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.2);
+}
+
+.start {
+    background: #8b42e8;
+    color: white;
+}
+
+.pause {
+    background: #e7a52d;
+    color: #111;
+}
+
+.resume {
+    background: #168fbc;
+    color: white;
+}
+
+.reset {
+    background: #d94b68;
+    color: white;
+}
+
+.message {
+    color: #c18aff;
+    margin-top: 25px;
+    font-size: 14px;
+    min-height: 22px;
+}
+
+.presets {
+    margin-top: 30px;
+}
+
+.presets p {
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.presets button {
+    background: #26203d;
+    border: 1px solid #8043bd;
+    color: #d3adff;
+    margin: 5px;
+}
+
+.about-section {
+    background: #111020;
+}
+
+.about-section p {
+    max-width: 600px;
+    margin: 20px auto;
+    color: #aaa;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #85819a;
+    background: #080812;
+    border-top: 1px solid #30205c;
+    font-size: 12px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 10px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding-top: 60px;
+    }
+
+    .timer-card {
+        padding: 30px 12px;
+    }
+
+    .time-inputs {
+        gap: 10px;
+    }
+
+    .time-inputs input {
+        width: 75px;
+        font-size: 17px;
+    }
+
+    .buttons button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+}
